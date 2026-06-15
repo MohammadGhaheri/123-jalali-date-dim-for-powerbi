@@ -1,0 +1,179 @@
+﻿EventID,EventCalendarType,EventKey,EventMMDD,TitleFA,TitleEN,Category,IsOfficialHoliday,ReliabilityLevel,Notes
+S_0101,Solar,S_0101,0101,نوروز,Nowruz,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0102,Solar,S_0102,0102,تعطیل نوروز,Nowruz Holiday,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0103,Solar,S_0103,0103,تعطیل نوروز,Nowruz Holiday,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0104,Solar,S_0104,0104,تعطیل نوروز,Nowruz Holiday,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0112,Solar,S_0112,0112,روز جمهوری اسلامی ایران,Islamic Republic Day,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0113,Solar,S_0113,0113,روز طبیعت,Nature Day,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0212,Solar,S_0212,0212,روز معلم,Teacher's Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_0303,Solar,S_0303,0303,آزادسازی خرمشهر,Liberation of Khorramshahr,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_0314,Solar,S_0314,0314,رحلت امام خمینی,Demise of Imam Khomeini,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0315,Solar,S_0315,0315,قیام ۱۵ خرداد,Khordad 15 Uprising,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_0604,Solar,S_0604,0604,روز کارمند,Employee Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_0707,Solar,S_0707,0707,روز آتش‌نشانی و ایمنی,Firefighting and Safety Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_0813,Solar,S_0813,0813,روز دانش‌آموز,Student Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_0916,Solar,S_0916,0916,روز دانشجو,University Student Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_1122,Solar,S_1122,1122,پیروزی انقلاب اسلامی,Islamic Revolution Victory Day,Official Holiday,True,Fixed Solar,Solar fixed holiday
+S_1215,Solar,S_1215,1215,روز درختکاری,Tree Planting Day,Iran Calendar Event,False,Fixed Solar,Common Iran calendar event
+S_1229,Solar,S_1229,1229,روز ملی شدن صنعت نفت,Oil Nationalization Day,Official Holiday,True,Fixed Solar,Solar fixed holiday
+G_0101,Gregorian,G_0101,0101,آغاز سال میلادی,New Year's Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_0308,Gregorian,G_0308,0308,روز جهانی زن,International Women's Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_0501,Gregorian,G_0501,0501,روز جهانی کارگر,International Workers' Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_0605,Gregorian,G_0605,0605,روز جهانی محیط زیست,World Environment Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_0927,Gregorian,G_0927,0927,روز جهانی گردشگری,World Tourism Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_1001,Gregorian,G_1001,1001,روز جهانی سالمندان,International Day of Older Persons,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_1005,Gregorian,G_1005,1005,روز جهانی معلم,World Teachers' Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_1024,Gregorian,G_1024,1024,روز ملل متحد,United Nations Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+G_1225,Gregorian,G_1225,1225,کریسمس,Christmas Day,International Occasion,False,Gregorian Fixed,Gregorian fixed occasion
+H_0109,Hijri,H_0109,0109,تاسوعای حسینی,Tasua,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0110,Hijri,H_0110,0110,عاشورای حسینی,Ashura,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0220,Hijri,H_0220,0220,اربعین حسینی,Arbaeen,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0228,Hijri,H_0228,0228,رحلت پیامبر اکرم و شهادت امام حسن مجتبی,Demise of Prophet Muhammad and Martyrdom of Imam Hasan,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0230,Hijri,H_0230,0230,شهادت امام رضا,Martyrdom of Imam Reza,Official Holiday,True,Approximate Hijri / Needs Official Verification,Official date is 30 Safar; may be affected by lunar month length
+H_0308,Hijri,H_0308,0308,شهادت امام حسن عسکری,Martyrdom of Imam Hasan al-Askari,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0317,Hijri,H_0317,0317,میلاد پیامبر اکرم و امام جعفر صادق,Birth of Prophet Muhammad and Imam Jafar al-Sadiq,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0603,Hijri,H_0603,0603,شهادت حضرت فاطمه زهرا,Martyrdom of Fatima Zahra,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0713,Hijri,H_0713,0713,ولادت امام علی,Birth of Imam Ali,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0727,Hijri,H_0727,0727,مبعث پیامبر اکرم,Mab'ath,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0815,Hijri,H_0815,0815,ولادت امام زمان,Birth of Imam Mahdi,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_0921,Hijri,H_0921,0921,شهادت امام علی,Martyrdom of Imam Ali,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_1001,Hijri,H_1001,1001,عید سعید فطر,Eid al-Fitr,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_1002,Hijri,H_1002,1002,تعطیل عید سعید فطر,Eid al-Fitr Holiday,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_1025,Hijri,H_1025,1025,شهادت امام جعفر صادق,Martyrdom of Imam Jafar al-Sadiq,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_1210,Hijri,H_1210,1210,عید سعید قربان,Eid al-Adha,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+H_1218,Hijri,H_1218,1218,عید سعید غدیر خم,Eid al-Ghadir,Official Holiday,True,Approximate Hijri / Needs Official Verification,Hijri fixed holiday; civil calendar approximation
+U_QUDS_13200725,Unique,U_QUDS_13200725,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13210717,Unique,U_QUDS_13210717,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13220701,Unique,U_QUDS_13220701,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13230624,Unique,U_QUDS_13230624,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13240616,Unique,U_QUDS_13240616,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13250601,Unique,U_QUDS_13250601,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13260523,Unique,U_QUDS_13260523,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13270515,Unique,U_QUDS_13270515,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13280431,Unique,U_QUDS_13280431,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13290423,Unique,U_QUDS_13290423,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13300407,Unique,U_QUDS_13300407,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13310330,Unique,U_QUDS_13310330,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13320322,Unique,U_QUDS_13320322,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13330307,Unique,U_QUDS_13330307,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13340229,Unique,U_QUDS_13340229,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13350221,Unique,U_QUDS_13350221,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13360206,Unique,U_QUDS_13360206,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13370129,Unique,U_QUDS_13370129,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13380113,Unique,U_QUDS_13380113,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13390105,Unique,U_QUDS_13390105,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13391226,Unique,U_QUDS_13391226,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13401211,Unique,U_QUDS_13401211,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13411203,Unique,U_QUDS_13411203,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13421125,Unique,U_QUDS_13421125,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13431109,Unique,U_QUDS_13431109,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13441101,Unique,U_QUDS_13441101,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13451016,Unique,U_QUDS_13451016,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13461008,Unique,U_QUDS_13461008,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13470929,Unique,U_QUDS_13470929,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13480914,Unique,U_QUDS_13480914,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13490906,Unique,U_QUDS_13490906,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13500828,Unique,U_QUDS_13500828,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13510812,Unique,U_QUDS_13510812,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13520804,Unique,U_QUDS_13520804,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13530719,Unique,U_QUDS_13530719,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13540711,Unique,U_QUDS_13540711,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13550702,Unique,U_QUDS_13550702,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13560618,Unique,U_QUDS_13560618,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13570610,Unique,U_QUDS_13570610,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13580602,Unique,U_QUDS_13580602,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13590517,Unique,U_QUDS_13590517,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13600509,Unique,U_QUDS_13600509,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13610425,Unique,U_QUDS_13610425,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13620417,Unique,U_QUDS_13620417,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13630408,Unique,U_QUDS_13630408,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13640324,Unique,U_QUDS_13640324,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13650316,Unique,U_QUDS_13650316,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13660308,Unique,U_QUDS_13660308,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13670223,Unique,U_QUDS_13670223,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13680215,Unique,U_QUDS_13680215,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13690131,Unique,U_QUDS_13690131,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13700123,Unique,U_QUDS_13700123,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13710114,Unique,U_QUDS_13710114,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13711228,Unique,U_QUDS_13711228,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13721220,Unique,U_QUDS_13721220,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13731205,Unique,U_QUDS_13731205,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13741127,Unique,U_QUDS_13741127,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13751119,Unique,U_QUDS_13751119,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13761103,Unique,U_QUDS_13761103,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13771025,Unique,U_QUDS_13771025,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13781017,Unique,U_QUDS_13781017,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13791002,Unique,U_QUDS_13791002,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13800923,Unique,U_QUDS_13800923,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13810908,Unique,U_QUDS_13810908,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13820830,Unique,U_QUDS_13820830,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13830822,Unique,U_QUDS_13830822,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13840806,Unique,U_QUDS_13840806,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13850728,Unique,U_QUDS_13850728,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13860720,Unique,U_QUDS_13860720,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13870705,Unique,U_QUDS_13870705,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13880627,Unique,U_QUDS_13880627,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13890612,Unique,U_QUDS_13890612,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13900604,Unique,U_QUDS_13900604,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13910527,Unique,U_QUDS_13910527,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13920511,Unique,U_QUDS_13920511,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13930503,Unique,U_QUDS_13930503,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13940426,Unique,U_QUDS_13940426,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13950411,Unique,U_QUDS_13950411,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13960402,Unique,U_QUDS_13960402,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13970318,Unique,U_QUDS_13970318,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13980310,Unique,U_QUDS_13980310,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_13990302,Unique,U_QUDS_13990302,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14000217,Unique,U_QUDS_14000217,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14010209,Unique,U_QUDS_14010209,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14020201,Unique,U_QUDS_14020201,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14030117,Unique,U_QUDS_14030117,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14040108,Unique,U_QUDS_14040108,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14041222,Unique,U_QUDS_14041222,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14051214,Unique,U_QUDS_14051214,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14061206,Unique,U_QUDS_14061206,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14071121,Unique,U_QUDS_14071121,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14081113,Unique,U_QUDS_14081113,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14091104,Unique,U_QUDS_14091104,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14101019,Unique,U_QUDS_14101019,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14111011,Unique,U_QUDS_14111011,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14120926,Unique,U_QUDS_14120926,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14130917,Unique,U_QUDS_14130917,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14140909,Unique,U_QUDS_14140909,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14150824,Unique,U_QUDS_14150824,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14160816,Unique,U_QUDS_14160816,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14170807,Unique,U_QUDS_14170807,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14180722,Unique,U_QUDS_14180722,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14190714,Unique,U_QUDS_14190714,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14200630,Unique,U_QUDS_14200630,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14210621,Unique,U_QUDS_14210621,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14220613,Unique,U_QUDS_14220613,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14230529,Unique,U_QUDS_14230529,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14240521,Unique,U_QUDS_14240521,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14250512,Unique,U_QUDS_14250512,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14260428,Unique,U_QUDS_14260428,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14270420,Unique,U_QUDS_14270420,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14280405,Unique,U_QUDS_14280405,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14290327,Unique,U_QUDS_14290327,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14300319,Unique,U_QUDS_14300319,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14310304,Unique,U_QUDS_14310304,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14320227,Unique,U_QUDS_14320227,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14330218,Unique,U_QUDS_14330218,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14340203,Unique,U_QUDS_14340203,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14350126,Unique,U_QUDS_14350126,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14360111,Unique,U_QUDS_14360111,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14370102,Unique,U_QUDS_14370102,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14371223,Unique,U_QUDS_14371223,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14381208,Unique,U_QUDS_14381208,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14391130,Unique,U_QUDS_14391130,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14401122,Unique,U_QUDS_14401122,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14411107,Unique,U_QUDS_14411107,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14421028,Unique,U_QUDS_14421028,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14431013,Unique,U_QUDS_14431013,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14441005,Unique,U_QUDS_14441005,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14450927,Unique,U_QUDS_14450927,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14460911,Unique,U_QUDS_14460911,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14470903,Unique,U_QUDS_14470903,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14480825,Unique,U_QUDS_14480825,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14490810,Unique,U_QUDS_14490810,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar
+U_QUDS_14500801,Unique,U_QUDS_14500801,,روز جهانی قدس,Quds Day,Iran Calendar Event,False,Needs Official Verification,Calculated: last Friday of Ramadan in civil Hijri calendar

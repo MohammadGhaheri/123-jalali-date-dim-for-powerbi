@@ -1,0 +1,25 @@
+{
+  "package_name": "123Jalali Date Dim for PowerBI",
+  "version": "v1.0.0",
+  "author": "Mohammad Ghaheri",
+  "description": "Persian/Jalali Date Dimension for Power BI with Light and Full versions, Date column, occasion model, Power BI sort documentation, and GitHub-ready structure.",
+  "date_range_start": "1320/01/01",
+  "date_range_end": "1450/12/29",
+  "row_count": 47847,
+  "included_tables": [
+    "Dim_jDate_Light",
+    "Dim_jDate_Full",
+    "Dim_Event",
+    "Bridge_DateEvent",
+    "Field_Dictionary"
+  ],
+  "powerbi_recommended_date_column": "Date",
+  "limitations": [
+    "Hijri-based occasions and holidays require official annual verification.",
+    "Not a legal/official calendar source for payroll, attendance, finance, contracts, or statutory reports.",
+    "Light version does not include official occasion data."
+  ],
+  "hijri_calendar_warning": "Hijri dates and Hijri-based official holidays may require annual validation against the official Iranian calendar and should not be used for legal/financial/payroll/attendance purposes without human verification.",
+  "license": "MIT",
+  "generated_at": "2026-06-15T13:03:51"
+}

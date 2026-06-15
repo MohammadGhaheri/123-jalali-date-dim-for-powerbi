@@ -1,0 +1,83 @@
+﻿TableName,ColumnName,RecommendedPowerBIDataType,DescriptionFA,PowerBIUsage,IsKey,IsSortColumn,IsRelationshipColumn,NotesLimitations
+Dim_jDate_Light,JalaliDateKey,Whole Number,کلید تاریخ شمسی yyyymmdd,Relationship با Fact شمسی,True,False,True,
+Dim_jDate_Light,JalaliDate,Text,تاریخ شمسی خوانا,نمایش,False,False,False,
+Dim_jDate_Light,GregorianDateKey,Whole Number,کلید تاریخ میلادی yyyymmdd,Relationship با Fact میلادی,True,False,True,
+Dim_jDate_Light,Date,Date,تاریخ واقعی میلادی,Mark as Date Table و رابطه استاندارد,False,False,True,ستون پیشنهادی برای Mark as Date Table
+Dim_jDate_Light,GregorianDate,Text,تاریخ میلادی متنی ISO,نمایش/کنترل,False,False,False,
+Dim_jDate_Light,JalaliYear,Whole Number,سال شمسی,محور/فیلتر سال,False,True,False,
+Dim_jDate_Light,HalfYearName,Text,نام نیمه سال,نمایش,False,False,False,Sort by HalfYearNumber
+Dim_jDate_Light,HalfYearNumber,Whole Number,شماره نیمه سال,Sort,False,True,False,
+Dim_jDate_Light,SeasonName,Text,نام فصل,نمایش,False,False,False,Sort by SeasonNumber
+Dim_jDate_Light,SeasonNumber,Whole Number,شماره فصل,Sort,False,True,False,
+Dim_jDate_Light,JalaliMonthName,Text,نام ماه شمسی,نمایش,False,False,False,Sort by JalaliMonthNumber
+Dim_jDate_Light,JalaliMonthNumber,Whole Number,شماره ماه شمسی,Sort,False,True,False,
+Dim_jDate_Light,WeekOfYear,Whole Number,شماره هفته سال,تحلیل هفتگی,False,True,False,هفته از ۱ فروردین محاسبه شده است.
+Dim_jDate_Light,DayOfWeekName,Text,نام روز هفته,نمایش,False,False,False,Sort by DayOfWeekNumber
+Dim_jDate_Light,DayOfWeekNumber,Whole Number,شماره روز هفته؛ شنبه=1 تا جمعه=7,Sort,False,True,False,
+Dim_jDate_Light,DayOfMonth,Whole Number,شماره روز ماه,تحلیل روزانه,False,True,False,
+Dim_jDate_Light,DayOfYear,Whole Number,شماره روز سال,تحلیل روز سال,False,True,False,
+Dim_jDate_Light,JalaliYearMonthKey,Whole Number,کلید سال-ماه شمسی yyyymm,Sort سال-ماه,True,True,False,نام قبلی JalaliMonthKey بود.
+Dim_jDate_Light,JalaliYearMonthName,Text,نام سال-ماه شمسی,محور ماهانه,False,False,False,Sort by JalaliYearMonthKey
+Dim_jDate_Light,JalaliYearQuarterKey,Whole Number,کلید سال-فصل شمسی,Sort سال-فصل,True,True,False,
+Dim_jDate_Light,JalaliYearQuarterName,Text,نام سال-فصل شمسی,محور فصلی,False,False,False,Sort by JalaliYearQuarterKey
+Dim_jDate_Light,IsFriday,True/False,آیا جمعه است؟,فیلتر تعطیلی هفتگی,False,False,False,
+Dim_jDate_Light,IsWeekend,True/False,آیا آخر هفته است؟,فیلتر آخر هفته,False,False,False,فعلاً معادل جمعه است.
+Dim_jDate_Light,IsOfficialHoliday,True/False,آیا تعطیل رسمی ناشی از مناسبت است؟,فیلتر تعطیلی رسمی,False,False,False,در Light همیشه False است.
+Dim_jDate_Light,IsHoliday,True/False,آیا تعطیل است؟ جمعه یا تعطیل رسمی,فیلتر تعطیلات,False,False,False,
+Dim_jDate_Light,HolidayReliabilityLevel,Text,سطح اطمینان تعطیلی,کنترل کیفیت,False,False,False,قمری‌ها نیازمند کنترل رسمی سالانه هستند.
+Dim_jDate_Full,JalaliDateKey,Whole Number,کلید تاریخ شمسی yyyymmdd,Relationship با Fact شمسی,True,False,True,
+Dim_jDate_Full,JalaliDate,Text,تاریخ شمسی خوانا,نمایش,False,False,False,
+Dim_jDate_Full,GregorianDateKey,Whole Number,کلید تاریخ میلادی yyyymmdd,Relationship با Fact میلادی,True,False,True,
+Dim_jDate_Full,Date,Date,تاریخ واقعی میلادی,Mark as Date Table و رابطه استاندارد,False,False,True,ستون پیشنهادی برای Mark as Date Table
+Dim_jDate_Full,GregorianDate,Text,تاریخ میلادی متنی ISO,نمایش/کنترل,False,False,False,
+Dim_jDate_Full,JalaliYear,Whole Number,سال شمسی,محور/فیلتر سال,False,True,False,
+Dim_jDate_Full,HalfYearName,Text,نام نیمه سال,نمایش,False,False,False,Sort by HalfYearNumber
+Dim_jDate_Full,HalfYearNumber,Whole Number,شماره نیمه سال,Sort,False,True,False,
+Dim_jDate_Full,SeasonName,Text,نام فصل,نمایش,False,False,False,Sort by SeasonNumber
+Dim_jDate_Full,SeasonNumber,Whole Number,شماره فصل,Sort,False,True,False,
+Dim_jDate_Full,JalaliMonthName,Text,نام ماه شمسی,نمایش,False,False,False,Sort by JalaliMonthNumber
+Dim_jDate_Full,JalaliMonthNumber,Whole Number,شماره ماه شمسی,Sort,False,True,False,
+Dim_jDate_Full,WeekOfYear,Whole Number,شماره هفته سال,تحلیل هفتگی,False,True,False,هفته از ۱ فروردین محاسبه شده است.
+Dim_jDate_Full,DayOfWeekName,Text,نام روز هفته,نمایش,False,False,False,Sort by DayOfWeekNumber
+Dim_jDate_Full,DayOfWeekNumber,Whole Number,شماره روز هفته؛ شنبه=1 تا جمعه=7,Sort,False,True,False,
+Dim_jDate_Full,DayOfMonth,Whole Number,شماره روز ماه,تحلیل روزانه,False,True,False,
+Dim_jDate_Full,DayOfYear,Whole Number,شماره روز سال,تحلیل روز سال,False,True,False,
+Dim_jDate_Full,JalaliYearMonthKey,Whole Number,کلید سال-ماه شمسی yyyymm,Sort سال-ماه,True,True,False,نام قبلی JalaliMonthKey بود.
+Dim_jDate_Full,JalaliYearMonthName,Text,نام سال-ماه شمسی,محور ماهانه,False,False,False,Sort by JalaliYearMonthKey
+Dim_jDate_Full,JalaliYearQuarterKey,Whole Number,کلید سال-فصل شمسی,Sort سال-فصل,True,True,False,
+Dim_jDate_Full,JalaliYearQuarterName,Text,نام سال-فصل شمسی,محور فصلی,False,False,False,Sort by JalaliYearQuarterKey
+Dim_jDate_Full,IsFriday,True/False,آیا جمعه است؟,فیلتر تعطیلی هفتگی,False,False,False,
+Dim_jDate_Full,IsWeekend,True/False,آیا آخر هفته است؟,فیلتر آخر هفته,False,False,False,فعلاً معادل جمعه است.
+Dim_jDate_Full,IsOfficialHoliday,True/False,آیا تعطیل رسمی ناشی از مناسبت است؟,فیلتر تعطیلی رسمی,False,False,False,در Light همیشه False است.
+Dim_jDate_Full,IsHoliday,True/False,آیا تعطیل است؟ جمعه یا تعطیل رسمی,فیلتر تعطیلات,False,False,False,
+Dim_jDate_Full,HolidayReliabilityLevel,Text,سطح اطمینان تعطیلی,کنترل کیفیت,False,False,False,قمری‌ها نیازمند کنترل رسمی سالانه هستند.
+Dim_jDate_Full,SolarEventKey,Text,SolarEventKey,تحلیل مناسبت‌ها,False,False,True,رابطه حرفه‌ای مناسبت‌ها بهتر است از Bridge_DateEvent و EventID انجام شود.
+Dim_jDate_Full,GregorianEventKey,Text,GregorianEventKey,تحلیل مناسبت‌ها,False,False,True,رابطه حرفه‌ای مناسبت‌ها بهتر است از Bridge_DateEvent و EventID انجام شود.
+Dim_jDate_Full,HijriEventKey,Text,HijriEventKey,تحلیل مناسبت‌ها,False,False,True,رابطه حرفه‌ای مناسبت‌ها بهتر است از Bridge_DateEvent و EventID انجام شود.
+Dim_jDate_Full,HijriDate,Text,HijriDate,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,HasOccasion,Text,HasOccasion,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,HasOfficialHoliday,True/False,HasOfficialHoliday,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,OccasionNames,Text,OccasionNames,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,HolidayNames,Text,HolidayNames,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,OccasionCategories,Text,OccasionCategories,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,PersianOccasion,Text,PersianOccasion,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,HolidayOccasion,Text,HolidayOccasion,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,InternationalOccasion,Text,InternationalOccasion,تحلیل مناسبت‌ها,False,False,False,
+Dim_jDate_Full,IranCalendarOccasion,Text,IranCalendarOccasion,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,EventID,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,True,False,True,
+Dim_Event,EventCalendarType,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,EventKey,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,EventMMDD,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,EventMMDD باید Text بماند.
+Dim_Event,TitleFA,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,TitleEN,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,Category,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,IsOfficialHoliday,True/False,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,ReliabilityLevel,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Dim_Event,Notes,Text,ستون جدول یکپارچه مناسبت‌ها,تحلیل مناسبت‌ها,False,False,False,
+Bridge_DateEvent,EventID,Text,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,True,False,True,
+Bridge_DateEvent,JalaliDateKey,Whole Number,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,True,False,True,
+Bridge_DateEvent,GregorianDateKey,Whole Number,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,False,False,True,
+Bridge_DateEvent,EventCalendarType,Text,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,False,False,False,
+Bridge_DateEvent,EventKey,Text,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,False,False,False,
+Bridge_DateEvent,IsOfficialHoliday,True/False,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,False,False,False,
+Bridge_DateEvent,ReliabilityLevel,Text,ستون جدول واسط تاریخ-مناسبت,Relationship و تحلیل چندمناسبتی,False,False,False,
